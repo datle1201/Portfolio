@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t">
+  <title id="t">A road from a college building to a tech office tower</title>
+  <rect width="800" height="450" fill="#f2ede6"/>
+  <path d="M60 400 C250 400 260 260 420 260 S640 140 740 120" fill="none" stroke="#2c3549" stroke-width="40" stroke-linecap="round"/>
+  <path d="M60 400 C250 400 260 260 420 260 S640 140 740 120" fill="none" stroke="#f2a900" stroke-width="4" stroke-dasharray="18 14"/>
+  <!-- college -->
+  <g transform="translate(70 250)">
+    <polygon points="0,40 70,0 140,40" fill="#1d2433"/>
+    <rect x="10" y="40" width="120" height="80" fill="#5b6782"/>
+    <rect x="25" y="55" width="14" height="50" fill="#f2ede6"/>
+    <rect x="63" y="55" width="14" height="50" fill="#f2ede6"/>
+    <rect x="101" y="55" width="14" height="50" fill="#f2ede6"/>
+  </g>
+  <!-- office tower -->
+  <g transform="translate(620 20)">
+    <rect width="120" height="80" fill="#1d2433"/>
+    <rect x="15" y="15" width="20" height="14" fill="#f2a900"/>
+    <rect x="50" y="15" width="20" height="14" fill="#f2a900"/>
+    <rect x="85" y="15" width="20" height="14" fill="#f2a900"/>
+    <rect x="15" y="45" width="20" height="14" fill="#f2a900"/>
+    <rect x="50" y="45" width="20" height="14" fill="#f2a900"/>
+    <rect x="85" y="45" width="20" height="14" fill="#f2a900"/>
+  </g>
+  <!-- milestones -->
+  <circle cx="300" cy="330" r="16" fill="#c8102e"/>
+  <circle cx="520" cy="215" r="16" fill="#c8102e"/>
+  <g font-family="sans-serif" font-size="22" font-weight="700" fill="#1d2433">
+    <text x="70" y="235">Learn</text>
+    <text x="250" y="380">Build</text>
+    <text x="470" y="185">Intern</text>
+    <text x="595" y="60" text-anchor="end">Engineer</text>
+  </g>
+</svg>
